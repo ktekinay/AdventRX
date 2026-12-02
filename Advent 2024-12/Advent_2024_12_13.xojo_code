@@ -75,7 +75,7 @@ Inherits AdventBase
 		    var px as integer = match.SubExpressionString( 1 ).ToInteger
 		    var py as integer = match.SubExpressionString( 2 ).ToInteger
 		    
-		    var xy as Pair = Math.SolveForXY( ax, bx, px, ay, by, py )
+		    var xy as Pair = MyMath.SolveForXY( ax, bx, px, ay, by, py )
 		    
 		    if xy is nil then
 		      continue
@@ -112,7 +112,7 @@ Inherits AdventBase
 		    var px as integer = match.SubExpressionString( 1 ).ToInteger + 10000000000000
 		    var py as integer = match.SubExpressionString( 2 ).ToInteger + 10000000000000
 		    
-		    var xy as Pair = Math.SolveForXY( ax, bx, px, ay, by, py )
+		    var xy as Pair = MyMath.SolveForXY( ax, bx, px, ay, by, py )
 		    
 		    if xy is nil then
 		      continue

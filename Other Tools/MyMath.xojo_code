@@ -1,5 +1,5 @@
 #tag Module
-Protected Module Math
+Protected Module MyMath
 	#tag Method, Flags = &h0
 		Function GreatestCommonDivisor(val1 As Integer, val2 As Integer) As Integer
 		  if val2 = 0 then
