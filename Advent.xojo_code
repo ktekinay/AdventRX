@@ -204,6 +204,35 @@ Protected Module Advent
 	#tag EndMethod
 
 	#tag Method, Flags = &h0
+		Function Repeat(s As String, count As Integer) As String
+		  var currentLength as integer = s.Bytes
+		  
+		  if count <= 0 or currentLength = 0 then
+		    return ""
+		  end if
+		  
+		  var targetLength as integer = currentLength * count
+		  var halfLength as integer = targetLength \ 2
+		   
+		  var result as string = s
+		  
+		  while currentLength <= halfLength
+		    result = result + result
+		    currentLength = currentLength + currentLength
+		  wend
+		  
+		  var diff as integer = targetLength - currentLength
+		  
+		  if diff <> 0 then
+		    result = result + result.LeftBytes( diff )
+		  end if
+		  
+		  return result
+		  
+		End Function
+	#tag EndMethod
+
+	#tag Method, Flags = &h0
 		Sub Reverse(Extends arr() As String)
 		  var midPoint as integer = ( arr.LastIndex - 1 ) \ 2
 		  

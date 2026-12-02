@@ -480,10 +480,11 @@ End
 		  AddRow new Advent_2025_12_11
 		  
 		  // Auto-run
-		  Timer.CallLater 10, AddressOf RunEventTimer, new Advent_2026_12_01
+		  Timer.CallLater 10, AddressOf RunEventTimer, new Advent_2026_12_02
 		  
 		  // 2026
 		  AddRow new Advent_2026_12_01
+		  AddRow new Advent_2026_12_02
 		  
 		  // Expand
 		  ExpandYear 2026
