@@ -287,6 +287,7 @@ Class=Junction;Advent 2025-12/M_2025/Junction.xojo_code;&h0000000042EEFFFF;&h000
 Folder=Advent 2026-12;Advent 2026-12;&h000000003475CFFF;&h0000000000000000;false
 Class=Advent_2026_12_01;Advent 2026-12/Advent_2026_12_01.xojo_code;&h0000000015184FFF;&h000000003475CFFF;false
 Class=Advent_2026_12_02;Advent 2026-12/Advent_2026_12_02.xojo_code;&h0000000003121FFF;&h000000003475CFFF;false
+Class=Advent_2026_12_03;Advent 2026-12/Advent_2026_12_03.xojo_code;&h000000004DE137FF;&h000000003475CFFF;false
 Module=M_2026;Advent 2026-12/M_2026.xojo_code;&h000000002C0F5FFF;&h000000003475CFFF;false
 DefaultWindow=WndAdvent
 AppMenuBar=MainMenuBar
