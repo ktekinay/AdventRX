@@ -79,6 +79,7 @@ Inherits AdventBase
 		  var results as new Set
 		  var previousResults as new Set
 		  
+		  results.Add 0
 		  previousResults.Add 0
 		  
 		  var lastCount as integer
@@ -164,8 +165,9 @@ Inherits AdventBase
 
 	#tag Method, Flags = &h21
 		Private Shared Sub ProcessA(value as Integer, buttons() as MWButton, presses as Integer, results as Set, cache as Dictionary)
+		  results.Add value
+		  
 		  if presses = 0 then
-		    results.Add value
 		    return
 		  end if
 		  
