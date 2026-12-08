@@ -486,12 +486,13 @@ End
 		  AddRow new Advent_2026_12_04
 		  AddRow new Advent_2026_12_05
 		  AddRow new Advent_2026_12_06
+		  AddRow new Advent_2026_12_07
 		  
 		  // Expand
 		  ExpandYear 2026
 		  
 		  // Auto-run
-		  Timer.CallLater 10, AddressOf RunEventTimer, new Advent_2026_12_06
+		  Timer.CallLater 10, AddressOf RunEventTimer, new Advent_2026_12_07
 		  
 		End Sub
 	#tag EndMethod

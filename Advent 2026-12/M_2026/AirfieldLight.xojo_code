@@ -124,6 +124,14 @@ Inherits GridMember
 				"2 - UseValue"
 			#tag EndEnumValues
 		#tag EndViewProperty
+		#tag ViewProperty
+			Name="ID"
+			Visible=false
+			Group="Behavior"
+			InitialValue=""
+			Type="String"
+			EditorType=""
+		#tag EndViewProperty
 	#tag EndViewBehavior
 End Class
 #tag EndClass
